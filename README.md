@@ -46,9 +46,7 @@ All of this runs on your device.
 
 ## Install
 
-**Chrome Web Store: coming soon.**
-
-The listing is not live yet. When it is, the install link will be added here.
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/ai-privacy-guard/ialkicgihifpedcgoacnlomalilolnmp)** (free).
 
 ## Report a bug / get help
 
